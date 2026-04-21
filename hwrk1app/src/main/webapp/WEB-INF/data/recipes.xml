@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE recipes SYSTEM "../schema/recipes.dtd">
+<recipes>
+    <recipe id="1">
+        <title>Spaghetti Carbonara</title>
+        <cuisineTypes>
+            <cuisineType>Italian</cuisineType>
+            <cuisineType>European</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Intermediate</difficultyLevel>
+    </recipe>
+    <recipe id="2">
+        <title>Chicken Tikka Masala</title>
+        <cuisineTypes>
+            <cuisineType>Indian</cuisineType>
+            <cuisineType>Asian</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Intermediate</difficultyLevel>
+    </recipe>
+    <recipe id="3">
+        <title>Beef Tacos</title>
+        <cuisineTypes>
+            <cuisineType>Mexican</cuisineType>
+            <cuisineType>American</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Beginner</difficultyLevel>
+    </recipe>
+    <recipe id="4">
+        <title>Croissants</title>
+        <cuisineTypes>
+            <cuisineType>French</cuisineType>
+            <cuisineType>European</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Advanced</difficultyLevel>
+    </recipe>
+    <recipe id="5">
+        <title>Pad Thai</title>
+        <cuisineTypes>
+            <cuisineType>Thai</cuisineType>
+            <cuisineType>Asian</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Intermediate</difficultyLevel>
+    </recipe>
+    <recipe id="6">
+        <title>Greek Salad</title>
+        <cuisineTypes>
+            <cuisineType>Greek</cuisineType>
+            <cuisineType>Mediterranean</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Beginner</difficultyLevel>
+    </recipe>
+    <recipe id="7">
+        <title>Sushi Rolls</title>
+        <cuisineTypes>
+            <cuisineType>Japanese</cuisineType>
+            <cuisineType>Asian</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Advanced</difficultyLevel>
+    </recipe>
+    <recipe id="8">
+        <title>Classic Beef Burger</title>
+        <cuisineTypes>
+            <cuisineType>American</cuisineType>
+            <cuisineType>European</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Beginner</difficultyLevel>
+    </recipe>
+    <recipe id="9">
+        <title>Paella Valenciana</title>
+        <cuisineTypes>
+            <cuisineType>Spanish</cuisineType>
+            <cuisineType>Mediterranean</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Advanced</difficultyLevel>
+    </recipe>
+    <recipe id="10">
+        <title>Butter Chicken</title>
+        <cuisineTypes>
+            <cuisineType>Indian</cuisineType>
+            <cuisineType>Asian</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Intermediate</difficultyLevel>
+    </recipe>
+    <recipe id="11">
+        <title>Pizza Margherita</title>
+        <cuisineTypes>
+            <cuisineType>Italian</cuisineType>
+            <cuisineType>European</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Intermediate</difficultyLevel>
+    </recipe>
+    <recipe id="12">
+        <title>Tom Yum Soup</title>
+        <cuisineTypes>
+            <cuisineType>Thai</cuisineType>
+            <cuisineType>Asian</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Beginner</difficultyLevel>
+    </recipe>
+    <recipe id="13">
+        <title>Beef Stew</title>
+        <cuisineTypes>
+            <cuisineType>British</cuisineType>
+            <cuisineType>European</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Intermediate</difficultyLevel>
+    </recipe>
+    <recipe id="14">
+        <title>Hummus with Pita</title>
+        <cuisineTypes>
+            <cuisineType>Middle Eastern</cuisineType>
+            <cuisineType>Mediterranean</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Beginner</difficultyLevel>
+    </recipe>
+    <recipe id="15">
+        <title>Tonkotsu Ramen</title>
+        <cuisineTypes>
+            <cuisineType>Japanese</cuisineType>
+            <cuisineType>Asian</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Advanced</difficultyLevel>
+    </recipe>
+    <recipe id="16">
+        <title>Chicken Enchiladas</title>
+        <cuisineTypes>
+            <cuisineType>Mexican</cuisineType>
+            <cuisineType>American</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Intermediate</difficultyLevel>
+    </recipe>
+    <recipe id="17">
+        <title>Bouillabaisse</title>
+        <cuisineTypes>
+            <cuisineType>French</cuisineType>
+            <cuisineType>Mediterranean</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Advanced</difficultyLevel>
+    </recipe>
+    <recipe id="18">
+        <title>Dim Sum Dumplings</title>
+        <cuisineTypes>
+            <cuisineType>Chinese</cuisineType>
+            <cuisineType>Asian</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Advanced</difficultyLevel>
+    </recipe>
+    <recipe id="19">
+        <title>Moussaka</title>
+        <cuisineTypes>
+            <cuisineType>Greek</cuisineType>
+            <cuisineType>Mediterranean</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Intermediate</difficultyLevel>
+    </recipe>
+    <recipe id="20">
+        <title>Fish and Chips</title>
+        <cuisineTypes>
+            <cuisineType>British</cuisineType>
+            <cuisineType>European</cuisineType>
+        </cuisineTypes>
+        <difficultyLevel>Beginner</difficultyLevel>
+    </recipe>
+</recipes>
