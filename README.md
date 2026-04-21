@@ -10,7 +10,7 @@ A Java web application built with Maven and deployed on Apache Tomcat, that faci
 
 ## Repository
 
-https://github.com/balba-tudorr/recipe-recommender
+https://github.com/tudorb1011/semantic-web-course-hwrk1
 
 ## Features
 
